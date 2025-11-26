@@ -31,7 +31,7 @@ cd /home/user/ros2_ws/src/ros2_ws/src/PXP-Autopilot
 
 make px4_sitl gz_quad_plus
 ```
-In another terminal:
+When launching the drone, remember to **always** run in another terminal:
 ```bash
 cd /home/user/ros2_ws/src/ros2_ws/src
 
@@ -48,14 +48,6 @@ cd /home/user/ros2_ws/src/ros2_ws/src
 
 ros2 run force_land force_land
 ```
-In another terminal:
-```bash
-cd /home/user/ros2_ws/src/ros2_ws/src
-
-. install/setup.bash
-
-. DDS_run.sh
-```	
 
 To plot the drone altitude and the manual control setpoint:
 ```bash
@@ -71,14 +63,6 @@ cd /home/user/ros2_ws/src/ros2_ws/src
 
 ros2 run offboard_rl trajectory_planner
 ```
-In another terminal:
-```bash
-cd /home/user/ros2_ws/src/ros2_ws/src
-
-. install/setup.bash
-
-. DDS_run.sh
-```	
 
 To plot the requested data aquired during the simulation:
 ```bash
@@ -86,3 +70,4 @@ cd /home/user/ros2_ws/src/ros2_ws/src/results_plan_trajectory/results
 	
 python3 plot_trajectory.py testfinale
 ```
+
